@@ -1,0 +1,10 @@
+modules = ["nodejs-20"]
+
+run = "npm run build && npm start"
+
+[deployment]
+run = ["bash", "-lc", "npm run build && npm start"]
+
+[env]
+NODE_ENV = "production"
+PORT = "3000"
